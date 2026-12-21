@@ -172,6 +172,8 @@ public class EjericiosVectores
 
 
 
+
+
         int[,] matrizCuadrada = new int [N,N];
 
         for (int i = 0; i < N; i++)
